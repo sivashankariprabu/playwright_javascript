@@ -1,0 +1,20 @@
+{
+  "name": "javascript_practise",
+  "version": "1.0.0",
+  "description": "",
+  "main": "UI.spec.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^25.5.0",
+    "allure-playwright": "^3.14.0"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

@@ -1,0 +1,12 @@
+Before all tests
+API Response: {
+  token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTk4ZmY5ZWU3Y2Q2OTcxMGZiYWQ2NzAiLCJ1c2VyRW1haWwiOiJzaGFua2FyaXByYWJ1MTExMTI2QGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjk5OTk5MDAwMDAsInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTM4Nzg4MTAsImV4cCI6MTgyNTQzNjQxMH0.fNZ0YYjxTlBdH2fB1FTV4gL3DcjI0KJDpT51znuKO54',
+  userId: '6a98ff9ee7cd69710fbad670',
+  message: 'Login Successfully'
+}
+Order Response: {
+  orders: [ '6aec6b1a92a4341c4c0562d5' ],
+  productOrderId: [ '6960ea76c941646b7a8b3dd5' ],
+  message: 'Order Placed Successfully'
+}
+Order ID: 6aec6b1a92a4341c4c0562d5
